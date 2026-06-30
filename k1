@@ -1,0 +1,68 @@
+DATABASE_NAME = "empresa.db"
+
+COMPANY_NAME = "Enterprise Inventory System"
+
+VERSION = "1.0.0"
+
+AUTHOR = "Karol Barrera"
+
+MAX_LOGIN_ATTEMPTS = 3
+
+DEFAULT_LANGUAGE = "es"
+
+DATE_FORMAT = "%d/%m/%Y"
+
+TIMEZONE = "America/Bogota"
+from database.database import Database
+
+
+def mostrar_menu():
+
+    print("=" * 50)
+
+    print("ENTERPRISE INVENTORY SYSTEM")
+
+    print("=" * 50)
+
+    print("1. Usuarios")
+
+    print("2. Empleados")
+
+    print("3. Clientes")
+
+    print("4. Proveedores")
+
+    print("5. Productos")
+
+    print("6. Inventario")
+
+    print("7. Compras")
+
+    print("8. Ventas")
+
+    print("9. Reportes")
+
+    print("0. Salir")
+
+
+def main():
+
+    db = Database()
+
+    db.connect()
+
+    while True:
+
+        mostrar_menu()
+
+        opcion = input("Seleccione una opción: ")
+
+        if opcion == "0":
+            break
+
+        else:
+            print("Módulo en construcción...")
+
+
+if __name__ == "__main__":
+    main()
